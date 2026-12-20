@@ -1,0 +1,20 @@
+# Build output
+build/
+cmake-build-*/
+
+# vcpkg (only appears if you run vcpkg install directly in the project)
+vcpkg_installed/
+
+# Personal CMake settings (machine-specific paths like VCPKG_ROOT)
+CMakeUserPresets.json
+
+# clangd
+.cache/
+compile_commands.json
+
+# IDEs
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
