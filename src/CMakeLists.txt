@@ -1,5 +1,7 @@
 add_library(kv_core
-    kv/store.cpp)
+    kv/store.cpp
+        kv/resp.cpp
+        kv/resp.hpp)
 target_include_directories(kv_core PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
 target_compile_options(kv_core PRIVATE -fno-exceptions)
 kv_set_warnings(kv_core)
